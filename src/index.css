@@ -1,0 +1,31 @@
+body{
+    background-color:orange;
+    color:white;
+    
+}
+
+.card{
+    background-color:white;
+    height:640px;  
+    width:960px;
+    border-radius:20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav{
+    background-color:gold;
+    padding:20px;
+    margin:5px; 
+    border:2px solid black;
+
+}
+.inner-card{
+    background-color:black;
+    padding:20px;
+    height:90%;
+    width:90%;
+    border-radius:10px;
+
+}
